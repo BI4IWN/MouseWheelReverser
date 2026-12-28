@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.2 — 2026-12-28
+
+### 许可证变更
+
+- 由 MIT 更换为 **MITNC-1.0**（MIT + NO CLAUDE）：MIT 式授权 + 权利保留条款，
+  详见 [LICENSE](../LICENSE)。项目转为 source-available 授权模式。
+
 ## 1.1.1 — 2026-09-18
 
 ### 修复：重启后手势键失效

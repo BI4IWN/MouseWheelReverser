@@ -145,4 +145,5 @@ tail -f ~/Library/Logs/scroll-reverser.log   # 日志
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE）：MIT 式授权 + 对特定方的权利保留条款。
+任何人可自由使用、修改、分发本项目，仅受 [LICENSE](LICENSE) 第 2 节约束。
